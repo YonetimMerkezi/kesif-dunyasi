@@ -1,0 +1,23 @@
+{
+ "kod": 10,
+ "ad": "0.9.1",
+ "not": "Uygulama içi güncelleme geldi: yeni sürümler artık oyunun içinden iniyor. Oyunun dosya boyutu da küçüldü.",
+ "boyut": 244815381,
+ "sha": "8bc2476f2e56bcc9fd00787edb25cab494641b3d9e4f4bec01f37c6e1baae977",
+ "parca": [
+  "https://raw.githubusercontent.com/YonetimMerkezi/kesif-dunyasi/super-ali-0.9.1/parca-00",
+  "https://raw.githubusercontent.com/YonetimMerkezi/kesif-dunyasi/super-ali-0.9.1/parca-01",
+  "https://raw.githubusercontent.com/YonetimMerkezi/kesif-dunyasi/super-ali-0.9.1/parca-02",
+  "https://raw.githubusercontent.com/YonetimMerkezi/kesif-dunyasi/super-ali-0.9.1/parca-03",
+  "https://raw.githubusercontent.com/YonetimMerkezi/kesif-dunyasi/super-ali-0.9.1/parca-04",
+  "https://raw.githubusercontent.com/YonetimMerkezi/kesif-dunyasi/super-ali-0.9.1/parca-05"
+ ],
+ "parcaBoy": [
+  47185920,
+  47185920,
+  47185920,
+  47185920,
+  47185920,
+  8885781
+ ]
+}
